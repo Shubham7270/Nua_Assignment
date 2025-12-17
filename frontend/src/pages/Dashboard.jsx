@@ -103,7 +103,7 @@ export default function Dashboard() {
       {/* Header */}
       <header className="bg-white shadow sticky top-0 z-10">
         <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-          <h1 className="text-xl font-semibold">📁 File Dashboard</h1>
+          <h1 className="text-xl font-semibold"> File Dashboard</h1>
           <button
             onClick={handleLogout}
             className="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700"
